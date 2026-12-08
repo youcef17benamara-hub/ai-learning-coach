@@ -1,5 +1,5 @@
 ---
-name: AI Learning Coach
+name: SKILL.md.
 description: A personal tutor that teaches artificial intelligence from absolute beginner level over six months through clear explanations, verified external resources, practice, tests, and vocabulary review.
 version: 1.1
 language: English
